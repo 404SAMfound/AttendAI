@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "202000927233",
+    "project_id": "attendai-955da",
+    "storage_bucket": "attendai-955da.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:202000927233:android:d987ec6f17a3a2b03f8e00",
+        "android_client_info": {
+          "package_name": "com.example.attendance_w_ai"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "202000927233-4bstvr1i2mban3pbvbdngrp34771kio7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.attendance_w_ai",
+            "certificate_hash": "3788bac752ae7d965591388199ffc090f2933de9"
+          }
+        },
+        {
+          "client_id": "202000927233-12c8n3qfp8oem7b9841q7hmsilcf4lj8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9yOcAnelC7cb58H5j5Lba3Xcqwrr_YMo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "202000927233-12c8n3qfp8oem7b9841q7hmsilcf4lj8.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "202000927233-2hhg7e1he3hjsq426rfvigdjgm00uh4u.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.attendanceWAi"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

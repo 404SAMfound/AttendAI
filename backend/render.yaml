@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: attendance-ai-backend
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: PORT
+        value: 8080
+      - key: FIREBASE_SERVICE_ACCOUNT_JSON
+        sync: false
+    healthCheckPath: /health

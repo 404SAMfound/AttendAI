@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+firebase-admin
+python-multipart
+face_recognition
+numpy
+opencv-python-headless
